@@ -28,6 +28,7 @@ Currently in active development, the project features a robust data architecture
 
 | Component | Technology | Version |
 | :--- | :--- | :--- |
+| **Programming Language** | Python | `3.14.2` |
 | **Framework** | FastAPI | `0.141.1` |
 | **ASGI Server** | Uvicorn | `0.53.0` |
 | **ORM** | SQLAlchemy | `2.0.54` |
